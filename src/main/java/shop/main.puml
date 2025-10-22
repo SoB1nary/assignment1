@@ -1,0 +1,87 @@
+@startuml
+'https://plantuml.com/class-diagram
+
+class Order {
+String id
+Customer customer
+Products product
+boolean isComplete
++getId()
++complete()
++isComplete()
++setCustomer()
++getCustomer()
++setProduct()
++getProduct()
+}
+class User {
+String name
+String password
+String email
++setName()
++getName()
++setPassword()
++getPassword()
++setEmail()
++getEmail()
+}
+class Customer {
+float balance
++addBalance()
++deductBalance()
++getBalance()
++setBalance()
+}
+
+class Employee {
+String role
++getRole()
++setRole()
+}
+
+class Products{
+String id
+String name
+integer count
+float cost
++getId()
++getName()
++setName()
++getCount()
++setCount()
++getCost()
++setCost()
+}
+
+class Book {
+String author
++getAuthor()
++setAuthor()
+}
+
+class Electronics {
+float power_draw
++getPowerDraw()
++setPowerDraw()
+}
+
+class Clothing {
+float brand
++getBrand()
++setBrand()
+}
+
+
+
+User <|- Customer
+User <|- Employee
+Products <|- Clothing
+Products <|- Electronics
+Products <|- Book
+
+Order --> Customer
+Order --> Products
+
+
+
+@enduml
